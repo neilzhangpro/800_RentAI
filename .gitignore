@@ -30,3 +30,4 @@ build/
 *.mp4
 *.mov
 *.avi
+.env

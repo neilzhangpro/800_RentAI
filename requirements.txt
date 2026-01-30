@@ -1,0 +1,12 @@
+# Core dependencies
+rich>=13.0.0
+questionary>=2.0.0
+
+# AI Chatbot dependencies
+langchain>=0.3.0
+langchain-openai>=0.3.0
+langgraph>=0.2.0
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=8.0.0

@@ -131,7 +131,7 @@ The system uses SQLite database which is **automatically initialized on first ru
 - **Database File**: `car_rental.db`
 - **Schema Script**: `init_database.sql`
 
-### AI Chatbot Configuration (Optional)
+### AI Chatbot Configuration
 
 To enable the AI assistant feature:
 

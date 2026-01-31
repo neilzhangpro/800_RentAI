@@ -94,7 +94,7 @@ A command-line based car rental management system developed for MSE800 Professio
 
 ```bash
 # If using git
-git clone [<repository-url>](https://github.com/neilzhangpro/800_RentAI.git)
+git clone https://github.com/neilzhangpro/800_RentAI.git
 cd Car_Rental_System
 
 # Or extract the source code folder to your preferred location
